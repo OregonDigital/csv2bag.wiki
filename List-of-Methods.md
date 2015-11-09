@@ -16,7 +16,7 @@ This list gives an overview of most of the methods available for mapping. Consul
 
 | Method Name | Authorities | Notes |
 | ----------- | ----------- | ----- |
-| rights | Creative Commons, Europeana, OpaqueNamespace | Only licenses on whitelist accepted |
+| rights | Creative Commons, Europeana, OpaqueNamespace | Only licenses on whitelist accepted. Will accept URI or string. |
 
 
 
