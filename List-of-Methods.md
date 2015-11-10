@@ -12,6 +12,13 @@ This list gives an overview of most of the methods available for mapping. Consul
 | geographic_pup | Geonames | Same as geographic, but generates "http://id.loc.gov/vocabulary/relators/pup" predicate instead |
 
 
+#### [Subject](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/subject.rb)
+
+| Method Name | Authorities | Notes |
+| ----------- | ----------- | ----- |
+| subject | LCSH | Will accept a ';'-separated list |
+
+
 #### [Rights](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/rights.rb)
 
 | Method Name | Authorities | Notes |
