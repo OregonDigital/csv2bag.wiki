@@ -25,6 +25,12 @@ This list gives an overview of most of the methods available for mapping. Consul
 | ----------- | ----------- | ----- |
 | rights | Creative Commons, Europeana, OpaqueNamespace | Only licenses on whitelist accepted. Will accept URI or string. |
 
+#### [Language](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/language.rb)
+
+| Method Name | Authorities | Notes |
+| ----------- | ----------- | ----- |
+| iso_language | ISO 639-1, ISO 639-2, MARC Languages | Will accept a ';'-separated list |
+
 
 
 
