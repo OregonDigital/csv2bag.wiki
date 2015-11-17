@@ -2,6 +2,20 @@ This list gives an overview of most of the methods available for mapping. Consul
 
 **Note: this is a work in progress**
 
+#### [Creator](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/creator.rb)
+
+| Method Name | Authorities | Notes |
+| ----------- | ----------- | ----- |
+| creator | LCNAF, LCSH | Will accept a ";"-separated list |
+| contributor | LCNAF, LCSH | Same as creator but uses contributor predicate instead |
+| artist | LCNAF, LCSH | Same as creator but uses artist predicate instead |
+| author | LCNAF, LCSH | Same as creator but uses author predicate instead |
+| editor | LCNAF, LCSH | Same as creator but uses editor predicate instead |
+| interviewee | LCNAF, LCSH | Same as creator but uses interviewee predicate instead |
+| interviewer | LCNAF, LCSH | Same as creator but uses interviewer predicate instead |
+| translator | LCNAF, LCSH | Same as creator but uses translator predicate instead |
+
+
 #### [Geographic](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/geographic.rb)
 
 | Method Name | Authorities | Notes |
