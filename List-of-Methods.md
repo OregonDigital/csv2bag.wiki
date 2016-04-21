@@ -7,13 +7,13 @@ This list gives an overview of most of the methods available for mapping. Consul
 | Method Name | Authorities | Notes |
 | ----------- | ----------- | ----- |
 | creator | LCNAF, LCSH | Will accept a ";"-separated list |
-| contributor | LCNAF, LCSH | Same as creator but uses contributor predicate instead |
-| artist | LCNAF, LCSH | Same as creator but uses artist predicate instead |
-| author | LCNAF, LCSH | Same as creator but uses author predicate instead |
-| editor | LCNAF, LCSH | Same as creator but uses editor predicate instead |
-| interviewee | LCNAF, LCSH | Same as creator but uses interviewee predicate instead |
-| interviewer | LCNAF, LCSH | Same as creator but uses interviewer predicate instead |
-| translator | LCNAF, LCSH | Same as creator but uses translator predicate instead |
+| contributor | LCNAF, LCSH | Same as **creator** but uses Contributor predicate instead |
+| artist | LCNAF, LCSH | Same as **creator** but uses Artist predicate instead |
+| author | LCNAF, LCSH | Same as **creator** but uses Author predicate instead |
+| editor | LCNAF, LCSH | Same as **creator** but uses Editor predicate instead |
+| interviewee | LCNAF, LCSH | Same as **creator** but uses Interviewee predicate instead |
+| interviewer | LCNAF, LCSH | Same as **creator** but uses Interviewer predicate instead |
+| translator | LCNAF, LCSH | Same as **creator** but uses Translator predicate instead |
 
 
 #### [Geographic](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/geographic.rb)
@@ -21,9 +21,9 @@ This list gives an overview of most of the methods available for mapping. Consul
 | Method Name | Authorities | Notes |
 | ----------- | ----------- | ----- |
 | geographic | Geonames | Will accept a ";"-separated list |
-| geographic_oregon | Geonames | Same as geographic but searches limited to Oregon |
-| geographic_us | Geonames | Same as geographic but searches limited to United States |
-| geographic_pup | Geonames | Same as geographic, but generates "http://id.loc.gov/vocabulary/relators/pup" predicate instead |
+| geographic_oregon | Geonames | Same as **geographic** but searches limited to Oregon |
+| geographic_us | Geonames | Same as **geographic** but searches limited to United States |
+| geographic_pup | Geonames | Same as **geographic**, but uses "http://id.loc.gov/vocabulary/relators/pup" predicate instead |
 
 
 #### [Subject](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/subject.rb)
@@ -31,6 +31,14 @@ This list gives an overview of most of the methods available for mapping. Consul
 | Method Name | Authorities | Notes |
 | ----------- | ----------- | ----- |
 | subject | LCSH | Will accept a ';'-separated list |
+
+
+#### [AAT / Worktype](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/aat.rb)
+
+| Method Name | Authorities | Notes |
+| ----------- | ----------- | ----- |
+| aat | AAT | Will accept a ';'-separated list |
+| aat_subject | AAT | Same as **aat** but with Subject predicate |
 
 
 #### [Rights](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/rights.rb)
