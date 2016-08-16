@@ -14,6 +14,7 @@ This list gives an overview of most of the methods available for mapping. Consul
 | interviewee | LCNAF, LCSH | Same as **creator** but uses Interviewee predicate instead |
 | interviewer | LCNAF, LCSH | Same as **creator** but uses Interviewer predicate instead |
 | translator | LCNAF, LCSH | Same as **creator** but uses Translator predicate instead |
+| photographer | LCNAF, LCSH | Same as **creator** but uses Photographer predicate instead |
 
 
 #### [Geographic](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/geographic.rb)
