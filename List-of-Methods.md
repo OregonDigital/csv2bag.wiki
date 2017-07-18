@@ -54,6 +54,13 @@ This list gives an overview of most of the methods available for mapping. Consul
 | ----------- | ----------- | ----- |
 | iso_language | ISO 639-1, ISO 639-2, MARC Languages | Will accept a ';'-separated list |
 
+#### [Set](https://github.com/OregonDigital/csv2bag/blob/master/mapping_methods/set.rb)
+
+| Method Name | Authorities | Notes |
+| ----------- | ----------- | ----- |
+| set | N/A | Checks value for full Set resource URI `http://oregondigital.org/resource/osu-scarc` or will take just the Set ID `osu-scarc` and add resource URI base before output |
+| primarySet | N/A | Same as **set** but uses Primary Set predicate instead |
+
 
 
 
